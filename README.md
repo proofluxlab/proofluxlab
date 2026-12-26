@@ -12,7 +12,7 @@ I create interactive simulations that turn physics and mathematics into somethin
 
 ## 🚀 Featured project
 
-- **[prooflux-simulators](https://github.com/dipmajhi8-a11y/prooflux-simulators)** — the home for my physics & math simulator experiments
+- **[prooflux-simulators](https://github.com/proofluxlab/prooflux-simulators)** — the home for my physics & math simulator experiments
 
 ## 🎬 Watch
 
